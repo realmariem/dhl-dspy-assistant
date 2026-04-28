@@ -1,0 +1,6 @@
+To determine the percentage of DHL's energy coming from renewable sources and the number of certified sites, we need to analyze the given information. The key facts are:
+- 95% of electricity comes from renewable sources.
+- 61% of overall energy comes from renewable sources (not just electricity, but possibly including heat and other forms).
+- There are 12,114 sites worldwide, and 59% of them (7,219 sites) are certified according to ISO 14001 and 50001.
+
+Given this information, we'll combine the data from the two key points to find the answer.

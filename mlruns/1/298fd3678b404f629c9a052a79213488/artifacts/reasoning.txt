@@ -1,0 +1,5 @@
+To find the answer to this question, we need to identify the relevant information in the provided context. The key phrase that indicates DHL's target for electric vehicles in pick-up and delivery is "2030 AMBITION". We will look for any information related to the target for 2030, specifically for electric vehicles.
+
+Upon reading the text, we see that a significant percentage increase in e-vehicles is mentioned alongside the comparison to the 2030 ambition. This implies that the percentage increase is in relation to DHL's goal for 2030.
+
+The text also mentions the current percentage of e-vehicles in pick-up and delivery, which is 41.4%, and the percentage increase since the target year (2030) is mentioned, giving the result 66%. Since the goal is for pick-up and delivery, we must note there is an increase of about 96% in the number of e-vehicles as seen from the percentage increase, so as a proportion, 41.4% must be less than the target which is 66%.
